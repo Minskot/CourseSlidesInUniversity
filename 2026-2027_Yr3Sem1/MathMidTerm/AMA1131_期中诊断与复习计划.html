@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMA1131 Calculus — 期中诊断与查漏补缺计划</title>
+<style>
+:root{
+  --ink:#1c1c1e; --ink2:#4a4a4f; --ink3:#7a7a80;
+  --line:#e3e2dd; --line2:#c9c8c2;
+  --paper:#ffffff; --bg:#f6f5f1;
+  --red:#b03a2e; --redbg:#fdf3f1;
+  --teal:#0f6e56; --tealbg:#f0f7f4;
+  --amber:#8a5a12; --amberbg:#fdf7ec;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+  font-size:14.5px; line-height:1.72; -webkit-font-smoothing:antialiased;
+}
+.page{max-width:880px;margin:0 auto;background:var(--paper);padding:56px 60px 72px;box-shadow:0 1px 3px rgba(0,0,0,.06);}
+@page{size:A4;margin:15mm 14mm 16mm;}
+@media print{
+  body{background:#fff;font-size:10.6pt;line-height:1.66;}
+  .page{box-shadow:none;padding:0;max-width:none;}
+  .week{break-inside:auto;}
+  .week .wh{break-after:avoid;break-inside:avoid;}
+  .week .goal{break-after:avoid;}
+  .week .check{break-before:avoid;}
+  .qhead{break-inside:avoid;break-after:avoid;}
+  .qblock dl,.qblock .quote{break-inside:auto;}
+  tr,.callout,.kpi{break-inside:avoid;}
+  h2{break-after:avoid;margin-top:26px;}
+  h3{break-after:avoid;}
+  .kpi div{padding:11px 12px;}
+  .kpi .val{font-size:20px;}
+  .qblock{padding:13px 16px 5px;margin-bottom:11px;}
+  .quote{margin:7px 0;}
+  .mx{margin:8px 0 8px 4px;line-height:1.9;}
+  .rule{margin:16px 0 22px;}
+  .foot{margin-top:30px;}
+}
+h1{font-size:25px;line-height:1.35;font-weight:600;margin:0 0 6px;letter-spacing:-.2px;}
+.sub{color:var(--ink3);font-size:13px;margin:0 0 4px;letter-spacing:.02em;}
+.rule{height:3px;background:var(--ink);margin:22px 0 30px;}
+h2{font-size:16.5px;font-weight:600;margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line2);}
+h2 .num{color:var(--ink3);font-weight:500;margin-right:10px;font-variant-numeric:tabular-nums;}
+h3{font-size:14.5px;font-weight:600;margin:22px 0 8px;}
+p{margin:0 0 12px;}
+ul,ol{margin:0 0 14px;padding-left:22px;}
+li{margin-bottom:6px;}
+.m{font-family:"Cambria Math","Latin Modern Math",Cambria,Georgia,serif;font-size:15.5px;white-space:nowrap;}
+.m i{font-style:italic;}
+.mx{font-family:"Cambria Math",Cambria,Georgia,serif;font-size:15.5px;display:block;margin:10px 0 10px 4px;padding-left:14px;border-left:2px solid var(--line);line-height:2;}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:0 0 8px;}
+.kpi div{background:var(--paper);padding:16px 14px;}
+.kpi .lab{font-size:11.5px;color:var(--ink3);letter-spacing:.04em;margin-bottom:4px;}
+.kpi .val{font-size:23px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.5px;}
+.kpi .note{font-size:11.5px;color:var(--ink3);margin-top:2px;}
+table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:13.5px;}
+th{text-align:left;font-weight:600;color:var(--ink2);border-bottom:1.5px solid var(--line2);padding:8px 10px 8px 0;font-size:12.5px;letter-spacing:.03em;}
+td{border-bottom:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top;}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;padding-right:14px;}
+tr:last-child td{border-bottom:1.5px solid var(--line2);}
+.qblock{border:1px solid var(--line);border-left:3px solid var(--ink);padding:16px 20px 8px;margin:0 0 14px;background:#fcfcfa;}
+.qblock.lost{border-left-color:var(--red);}
+.qblock.full{border-left-color:var(--teal);}
+.qhead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:10px;}
+.qhead .t{font-size:14.5px;font-weight:600;}
+.qhead .s{font-size:13px;color:var(--ink3);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.qhead .s b{color:var(--red);font-weight:600;}
+.qhead .s .ok{color:var(--teal);}
+.qblock dl{margin:0;font-size:13.8px;}
+.qblock dt{font-size:11.5px;letter-spacing:.06em;color:var(--ink3);margin-top:10px;margin-bottom:2px;}
+.qblock dd{margin:0 0 6px;}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:2px;margin-right:6px;letter-spacing:.03em;vertical-align:1px;}
+.t-red{background:var(--redbg);color:var(--red);}
+.t-teal{background:var(--tealbg);color:var(--teal);}
+.t-amber{background:var(--amberbg);color:var(--amber);}
+.quote{background:#fbfaf7;border:1px solid var(--line);padding:8px 12px;font-size:13px;color:var(--ink2);margin:8px 0;font-family:"Cambria Math",Cambria,Georgia,serif;}
+.callout{border:1px solid var(--line2);background:#fbfaf7;padding:16px 20px;margin:18px 0;}
+.callout .h{font-weight:600;font-size:13px;margin-bottom:6px;letter-spacing:.02em;}
+.week{border:1px solid var(--line);margin:0 0 16px;}
+.week .wh{background:#f4f3ee;padding:10px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;align-items:baseline;}
+.week .wh .wt{font-weight:600;font-size:14px;}
+.week .wh .wd{font-size:12px;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums;}
+.week .goal{padding:10px 16px 0;font-size:13px;color:var(--ink2);}
+.week .goal b{color:var(--ink);}
+.week table{margin:6px 0 0;}
+.week td{padding:9px 10px 9px 16px;font-size:13.2px;}
+.week th{padding-left:16px;}
+.week tr:last-child td{border-bottom:none;}
+.week .check{padding:10px 16px;border-top:1px solid var(--line);background:#fcfcfa;font-size:12.8px;color:var(--ink2);}
+.week .check b{color:var(--teal);}
+.flow{counter-reset:step;list-style:none;padding:0;margin:14px 0;}
+.flow li{counter-increment:step;position:relative;padding:0 0 14px 38px;margin:0;}
+.flow li::before{content:counter(step);position:absolute;left:0;top:1px;width:22px;height:22px;border:1px solid var(--line2);border-radius:50%;font-size:11.5px;display:flex;align-items:center;justify-content:center;color:var(--ink2);}
+.flow li b{display:block;font-size:13.5px;}
+.flow li span{font-size:13px;color:var(--ink2);}
+.pill{display:inline-block;font-size:11.5px;border:1px solid var(--line2);padding:2px 9px;margin:0 6px 6px 0;color:var(--ink2);}
+.foot{margin-top:48px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3);}
+</style>
+</head>
+<body>
+<div class="page">
+
+<p class="sub">AMA1131 Calculus · Semester 1, 2026–27 · 任课教师 Hao Li</p>
+<h1>期中诊断与五周查漏补缺计划</h1>
+<p class="sub">Wu Peihang (24108869D)　·　试卷日期 2026 年 10 月 20 日　·　诊断日期 2026 年 11 月 8 日</p>
+<div class="rule"></div>
+
+<div class="kpi">
+  <div><div class="lab">期中得分</div><div class="val">82<span style="font-size:14px;color:var(--ink3);">/100</span></div><div class="note">8 题全部作答</div></div>
+  <div><div class="lab">评级</div><div class="val">B</div><div class="note">A 线 85，差 3 分</div></div>
+  <div><div class="lab">期中权重</div><div class="val">30%</div><div class="note">已得 24.6 / 30</div></div>
+  <div><div class="lab">期末权重</div><div class="val">60%</div><div class="note">决定总分的关键</div></div>
+</div>
+
+<p style="font-size:13px;color:var(--ink2);">按课程 rubric（A 85 / B 65 / C 50 / D 40）：若三次作业拿满 10 分，总分要到 A 需要期末 ≥ 84%；守住 B 只需期末 ≥ 51%。<b>82 分不是"差一点"，而是"结构上有明显可回收空间"</b>——下面每一分都能定位到具体动作。</p>
+
+<h2><span class="num">01</span>失分地图</h2>
+
+<table>
+<thead><tr><th>题号</th><th>考点</th><th class="n">得分</th><th class="n">失分</th><th>失分性质</th></tr></thead>
+<tbody>
+<tr><td>Q1</td><td>复合函数、定义域、反函数</td><td class="n">7/8</td><td class="n">−1</td><td>论证不严密</td></tr>
+<tr><td>Q2</td><td>分段函数连续与可导（定义法）</td><td class="n">11/12</td><td class="n">−1</td><td>概念混淆（基点）</td></tr>
+<tr><td>Q3</td><td>极限四小题</td><td class="n">13/16</td><td class="n">−3</td><td>符号错误 + 未收尾</td></tr>
+<tr><td>Q4</td><td>反三角函数、链式求导、对数求导</td><td class="n">7/16</td><td class="n">−9</td><td><b>主值区间缺失 + 一题空白</b></td></tr>
+<tr><td>Q5</td><td>隐函数一阶、二阶导数</td><td class="n">8/8</td><td class="n">0</td><td>—</td></tr>
+<tr><td>Q6</td><td>单调性、反函数导数、MVT</td><td class="n">12/12</td><td class="n">0</td><td>—</td></tr>
+<tr><td>Q7</td><td>Leibniz 高阶导数</td><td class="n">4/8</td><td class="n">−4</td><td><b>系数漏乘 + 连锁题放弃</b></td></tr>
+<tr><td>Q8</td><td>单调区间、极值、优化</td><td class="n">20/20</td><td class="n">0</td><td>—</td></tr>
+</tbody>
+</table>
+
+<p><b>一句话结论：</b>18 分的失分里，<b>只有 11 分是"做错了"</b>（知识或技巧缺口），<b>另外 7 分是"会做但没做、或写完没回到答案"</b>（Q4(c) 空白 4 分、Q7(b) 空白 2 分、Q3(d) 停在中间 1 分）。这意味着只补知识最多拿回 11 分，只改流程能拿回 7 分——两条都要走，而流程那条更快见效。</p>
+
+<div class="callout">
+  <div class="h">一个容易被忽略的画像</div>
+  <p style="margin-bottom:6px;">Q5、Q6、Q8 三题共 40 分全部满分。这三题的共同点是：<b>步骤多、有明确套路、需要文字论证</b>——隐函数二阶导的链条、MVT 的完整证明、全局最值"上确界取不到"的解释，你都写得很干净。</p>
+  <p style="margin:0;">相反，失分集中在 Q3(a)、Q4(b)、Q7 这类<b>短小、依赖公式记忆和技巧选择</b>的题。所以你的问题不是"数学能力弱"，而是<b>"技巧型小题的条件反射不够"+"长题卡住时没有止损"</b>。复习重点应放在后者，而不是把讲义从头再读一遍。</p>
+</div>
+
+<h2><span class="num">02</span>逐题解剖</h2>
+
+<div class="qblock lost">
+  <div class="qhead"><div class="t">Q1　复合函数与反函数</div><div class="s"><b>−1</b>　7 / 8</div></div>
+  <dl>
+    <dt>你做对的</dt>
+    <dd>F(x)=ln((x+1)/(2−x))，定义域 (−1,2)，端点极限 −∞ 与 +∞，值域 ℝ，反函数 (2e<sup>y</sup>−1)/(1+e<sup>y</sup>) 全部正确。</dd>
+    <dt>失分点</dt>
+    <dd>(c) 只写了「g<sub>min</sub>=g(−1)=−∞，g<sub>max</sub>=g(2)=+∞」，把<b>极限</b>写成了<b>函数值</b>，也没有引用"F 在 (−1,2) 上连续 + IVT"这条理由。(a) 的不等式一度写成 (x+1)(2−x) ≥ 0，应为 &gt; 0。</dd>
+    <dt>本质</dt>
+    <dd>结论全对，丢的是<b>论证的合法性</b>。本课程 rubric 明确写着 "justified conclusions"——答案对但理由不成立，会扣分。</dd>
+  </dl>
+</div>
+
+<div class="qblock lost">
+  <div class="qhead"><div class="t">Q2　分段函数的连续与可导</div><div class="s"><b>−1</b>　11 / 12</div></div>
+  <dl>
+    <dt>你做对的</dt>
+    <dd>(a) a = c = 1，左极限 √(1+0)=1，右极限靠 |x²sin(1/x)| ≤ x² 夹逼到 a，逻辑完整。</dd>
+    <dt>失分点</dt>
+    <dd>(b) 你用「基点 x、增量 h」去算 p′(x)（x&gt;0 的<b>一般点</b>），得到</dd>
+    </dl>
+    <div class="quote">p′(x) = b + 2x·sin(1/x) − cos(1/x)　→　于是写 b = 1 + cos(1/0⁺)</div>
+    <dl style="margin-top:10px;">
+    <dd>题目要的是 p′(0)，定义里的<b>基点必须是 0</b>、增量是 h：</dd>
+  </dl>
+  <div class="mx">[p(h) − p(0)] / h = [bh + h²sin(1/h)] / h = b + h·sin(1/h)，而 |h·sin(1/h)| ≤ |h| → 0，故 p′₊(0) = b</div>
+  <dl style="margin-top:6px;">
+    <dd>你算的是"<b>导函数在 0 的极限</b>"，那是"导数是否连续"，和"导数是否存在"是两件事。这个混淆正是 Lecture 5 的经典反例（可导但导函数不连续），必须彻底分开。</dd>
+    <dt>顺带</dt>
+    <dd>你在 x&lt;0 用第一原理又算了一遍 p′(x)，题目只问 0 点，这部分是纯浪费——考场上大约 4 分钟。</dd>
+  </dl>
+</div>
+
+<div class="qblock lost">
+  <div class="qhead"><div class="t">Q3　极限四小题</div><div class="s"><b>−3</b>　13 / 16</div></div>
+  <dl>
+    <dt>(a) 全错（约 −2）</dt>
+    <dd>你先把分子有理化（此处完全没必要），再"分子分母同除 x²"，把 x√(4x²+1)/x² 写成了 √(4+1/x²)——正确应是 √(4x²+1)/x，而 x&lt;0 时它等于 −√(4+1/x²)。<b>次数与符号双错</b>，于是得到 −5（正解 1）。</dd>
+    <dt>(b)(c) 正确</dt>
+    <dd>−4（三次 L'Hôpital）、2/3，过程干净。</dd>
+    <dt>(d) 停在中间（−1）</dt>
+    <dd>你正确得到 lim ln y = 1/2，然后就停了，答案写成 1/2。<b>取对数后必须还原</b>：ln y → 1/2 ⇒ y → e<sup>1/2</sup> = √e。</dd>
+    <dt>该记住的两条硬规则</dt>
+    <dd>① x → −∞ 时 √(x²) = |x| = <b>−x</b>；② 分子分母同除 x<sup>k</sup> 时，x 进出根号一律按 |x| 处理。③ 极限在 ∞ 处<b>优先"同除最高次"</b>，不要先有理化。</dd>
+  </dl>
+</div>
+
+<div class="qblock lost">
+  <div class="qhead"><div class="t">Q4　反三角函数与求导　<span class="tag t-red">最大失血点</span></div><div class="s"><b>−9</b>　7 / 16</div></div>
+  <dl>
+    <dt>(a) 4 / 4　完全正确</dt>
+    <dd>arcsin(sin 5π/4) = −π/4，arccos(cos 4π/3) = 2π/3，主值区间也写对了。这说明你<b>知道</b>主值区间这回事。</dd>
+
+    <dt>(b) 约 3 / 8（−5）　问题出在"知道"和"主动使用"之间</dt>
+    <dd>题目给了提示 cos(2 arctan t) = (1−t²)/(1+t²)，正解只要三步：</dd>
+  </dl>
+  <div class="mx">令 t = arctan|x| ∈ [0, π/2)　→　2t ∈ [0, π)，恰落在 arccos 的主值区间　→　Y(x) = 2 arctan|x|</div>
+  <p style="font-size:13.5px;">"验证 2t 落在 [0, π)"这一步，就是本题 8 分里的核心得分点，也是你完全没做的一步。</p>
+  <dl>
+    <dd>你走的是一条硬算路线，中途三处失稳：</dd>
+  </dl>
+  <div class="quote">① 把 (1−x²)/(1+x²) 记作 cos θ，但<b>没有规定 θ 的范围</b>——第一步就断了<br>
+  ② sin²θ = 1 − cos²θ 算出 4x²/(1+x²)²，却标成 <b>tan²|x|</b>（sin² 与 tan² 混淆）<br>
+  ③ tan²θ = 4x²/(1−x²)² 其实是对的，但用倍角三角形写成 tan|x| = <b>2x²</b>/(1−x²)（应为 2|x|，斜边也标成了 2x²）</div>
+  <dl style="margin-top:10px;">
+    <dd>Y′(x) 只写了 −1/√(1−u²) 就断在等号上：没有内层 u′，没有分段 ±2/(1+x²)，更没有 x=0 处的左右导数（Y′₊(0)=2、Y′₋(0)=−2 ⇒ <b>Y′(0) 不存在</b>）。</dd>
+
+    <dt>(c) 0 / 4　整题空白</dt>
+    <dd>Z = (1+x²)<sup>arctan x</sup> 是 Lecture 6 的标准题型，和 Q3(d) 完全同构（都是 f<sup>g</sup> 取对数）。<b>你在 Q3(d) 会做，却在这里交白卷</b>——这不是知识缺口，是 (b) 卡住后没有止损，把整页时间耗完了。</dd>
+  </dl>
+</div>
+
+<div class="qblock full">
+  <div class="qhead"><div class="t">Q5　隐函数一阶、二阶导数</div><div class="s"><span class="ok">满分</span>　8 / 8</div></div>
+  <dl><dd>y′ = −(2x+y)/(x+2y) = −4/5，切线 y = −4/5·x + 14/5；再对 2x+y+(x+2y)y′ = 0 求一次导得 y″ = −42/125。链条完整、符号正确。</dd></dl>
+</div>
+
+<div class="qblock full">
+  <div class="qhead"><div class="t">Q6　单调性、反函数导数、MVT</div><div class="s"><span class="ok">满分</span>　12 / 12</div></div>
+  <dl><dd>f′ = 1+1/x &gt; 0 ⇒ 单射；端点极限 ⇒ 值域 ℝ；g′(1) = 1/f′(1) = 1/2；g(1.04) ≈ 1.02；MVT 证明 f′(ξ) = 1+1/ξ &gt; 1 ⇒ f(1.04)−f(1) &gt; 0.04。这是全卷质量最高的一题。</dd></dl>
+</div>
+
+<div class="qblock lost">
+  <div class="qhead"><div class="t">Q7　Leibniz 高阶导数</div><div class="s"><b>−4</b>　4 / 8</div></div>
+  <dl>
+    <dt>(a) 约 4 / 6（−2）</dt>
+    <dd>h = x²e<sup>x</sup>，u = x², u′ = 2x, u″ = 2, u‴ = 0，所以只有 k = 0,1,2 三项：</dd>
+  </dl>
+  <div class="mx">h⁽⁴⁾ = C(4,0)·x²·e<sup>x</sup> + C(4,1)·(2x)·e<sup>x</sup> + C(4,2)·<b>2</b>·e<sup>x</sup> = e<sup>x</sup>(x² + 8x + <b>12</b>)</div>
+  <dl style="margin-top:6px;">
+    <dd>你写的是 C(4,2)·<b>2x</b>·e<sup>x</sup>，等于把 u″ 当成了 1（或把 2x 当成了 u″），结果 6e<sup>x</sup> 而不是 12e<sup>x</sup>。</dd>
+    <dt>(b) 0 / 2（−2）</dt>
+    <dd>因为 (a) 没有化简成 e<sup>x</sup>(x²+8x+12)，(b) 就一个字没写。<b>但只要 (a) 化简了，(b) 就是"代 x=0"的送分题：h⁽⁴⁾(0) = 12。</b>连锁题的自检没做，白丢 2 分。</dd>
+  </dl>
+</div>
+
+<div class="qblock full">
+  <div class="qhead"><div class="t">Q8　单调性、极值与优化</div><div class="s"><span class="ok">满分</span>　20 / 20</div></div>
+  <dl><dd>r′ = (1−x²)/(1+x²)²，单调区间正确；[−1,1) 上指出"1/2 是极限值、取不到 ⇒ 无全局最大值"，这个论证很到位；开箱 V = 4x³−52x²+160x，x ∈ (0,5)，x=2 唯一驻点，V(2)=144，全局性也论证了。</dd></dl>
+</div>
+
+<h2><span class="num">03</span>七条缺陷（按可训练性排序）</h2>
+
+<table>
+<thead><tr><th style="width:26px;">#</th><th>缺陷</th><th>类型</th><th>证据</th><th class="n">涉及分值</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>反三角"主值区间"不主动验</b>：会套公式，但一旦要自己构造角、验证角的落点，就跳过这一步</td><td><span class="tag t-red">知识</span></td><td>Q4(b) 设 cos θ 却不规定 θ 范围</td><td class="n">5</td></tr>
+<tr><td>2</td><td><b>高阶导公式结构不完整</b>：只记住 C(n,k)，不同时维护 u<sup>(k)</sup>，漏乘因子</td><td><span class="tag t-red">知识</span></td><td>Q7(a) 写成 6e<sup>x</sup></td><td class="n">2</td></tr>
+<tr><td>3</td><td><b>根式在 ±∞ 的符号纪律</b>：√(x²)=|x| 未成为条件反射；同除最高次时把 x "平方进根号"</td><td><span class="tag t-red">知识</span></td><td>Q3(a) 得 −5</td><td class="n">2</td></tr>
+<tr><td>4</td><td><b>三角恒等式在高代数负荷下失稳</b>：sin²/tan² 混淆、2x 与 2x² 混淆、斜边标错</td><td><span class="tag t-amber">技能</span></td><td>Q4(b) 连错三处</td><td class="n">2</td></tr>
+<tr><td>5</td><td><b>链式求导只写外层</b>：arccos(u) 记得 −1/√(1−u²)，忘 u′</td><td><span class="tag t-amber">技能</span></td><td>Q4(b) Y′(x) 断在等号</td><td class="n">2</td></tr>
+<tr><td>6</td><td><b>导数定义 = 定点极限</b>：用一般点的 p′(x) 去逼近 p′(0)，把"导数存在"和"导数连续"混为一谈</td><td><span class="tag t-red">概念</span></td><td>Q2(b) 出现 cos(1/h)</td><td class="n">1</td></tr>
+<tr><td>7</td><td><b>执行流程缺失</b>：① 无止损，一题卡住耗完整页；② 连锁题 (a) 不化简导致 (b) 放弃；③ 取对数不还原；④ 不用题目给的提示</td><td><span class="tag t-amber">执行</span></td><td>Q4(c) 空白、Q7(b) 空白、Q3(d) 停在中途</td><td class="n"><b>7</b></td></tr>
+</tbody>
+</table>
+
+<p style="font-size:13px;color:var(--ink2);">合计：知识/技能/概念类 11 分 + 执行类 7 分 = 18 分。第 7 条虽然排在最后，但它是<b>单条分值最高</b>、也最容易在两周内改掉的。</p>
+
+<h2><span class="num">04</span>五周计划</h2>
+
+<p>当前进度：教学计划到第 10 周（Lecture 10 定积分），期末考预计 12 月上中旬。所以计划分三段：<b>前两周修期中暴露的坑</b> → <b>第三、四周追平 Lecture 8–12 的积分</b> → <b>第五周全真模拟</b>。每周约 6–7 小时，拆成 4 个 1.5 小时左右的 block，每次只做一件事。</p>
+
+<div class="week">
+  <div class="wh"><div class="wt">W1 · 极限符号 + 反三角主值</div><div class="wd">11/9 – 11/15　≈ 6 h</div></div>
+  <div class="goal">目标：把 Q3、Q4 的坑填平。<b>本周不碰积分。</b></div>
+  <table>
+  <thead><tr><th style="width:52px;">Block</th><th>做什么</th><th style="width:180px;">产出</th></tr></thead>
+  <tbody>
+  <tr><td>B1 · 1.5h</td><td>x → ±∞ 含 √(ax²+bx+c) 的极限 8 题。每题下笔前先写一行 "<span class="m">√(x²)=|x|，x&lt;0 取 −x</span>"，固定走"同除最高次"三步，禁止先有理化。</td><td>「∞ 处根式符号卡」一张</td></tr>
+  <tr><td>B2 · 1.5h</td><td>反三角主值专项：arcsin(sin θ)、arccos(cos θ)、arctan(tan θ) 各 8 个 θ（覆盖四象限、负角、超一圈）。每题三行：θ 落在哪 → 折回主值区间 → 结果。</td><td>24 题全对，主值区间默写</td></tr>
+  <tr><td>B3 · 1.5h</td><td>Q4(b) 重做，<b>必须用题目给的提示</b>，四步走：设 t → 验 2t ∈ [0,π) → 分段求导 → 0 点左右导数。再补 4 道同型：arccos((1−x)/(1+x))、arcsin(2x/(1+x²))、arctan((1−x)/(1+x))、arcsec 型。</td><td>「反三角主值流程卡」</td></tr>
+  <tr><td>B4 · 1h</td><td>三角恒等式默写 + 纯代数 10 题（给 cos θ 求 tan 2θ、sin(θ/2)、sin 3θ）。用"单位圆 + 直角三角形"双通道互检，专门治 Q4(b) 那三处混淆。</td><td>10 题 ≤ 1 处错</td></tr>
+  </tbody>
+  </table>
+  <div class="check"><b>验收：</b>闭卷重做 Q3 + Q4 全套（32 分），限时 32 分钟，≥ 29 分。</div>
+</div>
+
+<div class="week">
+  <div class="wh"><div class="wt">W2 · Leibniz + f<sup>g</sup> 对数求导</div><div class="wd">11/16 – 11/22　≈ 5 h</div></div>
+  <div class="goal">目标：把 Q7 和 Q4(c) 变成送分题。</div>
+  <table>
+  <thead><tr><th style="width:52px;">Block</th><th>做什么</th><th style="width:180px;">产出</th></tr></thead>
+  <tbody>
+  <tr><td>B1 · 1.5h</td><td>Leibniz 结构化训练，固定模板：<b>先列 u, u′, u″, … 和 v<sup>(0)</sup>, …, v<sup>(n)</sup> 两行 → 只保留非零项 → 每项乘 C(n,k) → 提公因子</b>。8 题：(x²e<sup>x</sup>)⁽⁴⁾、(x³sin x)⁽⁴⁾、(x²ln x)⁽³⁾、(xe<sup>2x</sup>)⁽⁵⁾、(x²cos 2x)⁽⁴⁾ 等。每题都要"化简 + 代 x=0"。</td><td>「Leibniz 模板卡」</td></tr>
+  <tr><td>B2 · 1.5h</td><td>f<sup>g</sup> 对数求导 8 题：(1+x²)<sup>arctan x</sup>、x<sup>x</sup>、(sin x)<sup>x</sup>、(1+1/x)<sup>x</sup>、(ln x)<sup>ln x</sup> 等。<b>强制三步</b>：取对数 → 求导 → <b>还原成 y = …</b>。最后一步单独用红笔写。</td><td>「f<sup>g</sup> 三步卡」</td></tr>
+  <tr><td>B3 · 1h</td><td>链式求导"写全链条"：arccos(u)、arctan(u)、ln(u)、√(u)、u<sup>v</sup> 各 3 个，要求显式写出 u 与 u′ 再代入，不许心算。</td><td>15 题全对</td></tr>
+  <tr><td>B4 · 1h</td><td>Q7 完整重做（含 b）+ <b>连锁题自检训练</b>：凡 (a) 得到化简式，立刻代一个特殊值验算，再进 (b)。</td><td>养成 30 秒自检习惯</td></tr>
+  </tbody>
+  </table>
+  <div class="check"><b>验收：</b>Leibniz 类 6 题限时 15 分钟全对；f<sup>g</sup> 类 6 题限时 18 分钟全对。</div>
+</div>
+
+<div class="week">
+  <div class="wh"><div class="wt">W3 · 追平积分（Lecture 8–10）</div><div class="wd">11/23 – 11/29　≈ 6.5 h</div></div>
+  <div class="goal">目标：换元、分部、部分分式、定积分与 FTC。积分是"技巧选择"型内容，<b>正好补你最弱的那一环</b>。</div>
+  <table>
+  <thead><tr><th style="width:52px;">Block</th><th>做什么</th><th style="width:180px;">产出</th></tr></thead>
+  <tbody>
+  <tr><td>B1 · 1.5h</td><td>换元 + 标准积分表。用《AMA1131_Lecture8-9_积分练习》前半 + Tutorial 7.1–7.3。每题做完<b>对答案求导验证</b>（syllabus 明确建议的做法）。</td><td>练习前半完成</td></tr>
+  <tr><td>B2 · 2h</td><td>分部积分 + 部分分式（Tutorial 7.4–7.8）。整理一张<b>方法选择决策树</b>：见乘积 → 分部；见有理式 → 先比次数（假分式先长除）→ 分母可分解 → 部分分式；见 √(a²−x²) / a²+x² → 三角换元。</td><td>「积分方法决策树」一张</td></tr>
+  <tr><td>B3 · 1.5h</td><td>Lecture 10 定积分：Riemann 和、性质、FTC、变上限积分求导。做 10 题 d/dx ∫<sub>a</sub><sup>g(x)</sup> 型。</td><td>10 题全对</td></tr>
+  <tr><td>B4 · 1h</td><td>混合 20 道不定积分，限时 40 分钟。只订正错题，按"选错方法 / 算错 / 漏常数"三类归档。</td><td>错题归因表</td></tr>
+  </tbody>
+  </table>
+  <div class="check"><b>验收：</b>混合 20 题 ≥ 17 对；能不看笔记默画决策树。</div>
+</div>
+
+<div class="week">
+  <div class="wh"><div class="wt">W4 · 积分应用 + 首份全真卷（Lecture 11–12）</div><div class="wd">11/30 – 12/6　≈ 4.5 h</div></div>
+  <div class="goal">目标：面积、弧长、旋转体体积、reduction formula、积分 MVT；第一次完整限时。</div>
+  <table>
+  <thead><tr><th style="width:52px;">Block</th><th>做什么</th><th style="width:180px;">产出</th></tr></thead>
+  <tbody>
+  <tr><td>B1 · 2h</td><td>Lecture 11–12 + Tutorial 8.1–8.3。每个应用固定两句："先画图定上下限，再列式"。reduction formula 单独做 5 题。</td><td>8 道应用题</td></tr>
+  <tr><td>B2 · 1h40</td><td><b>首份 past paper 限时闭卷</b>（取 1131_Paper 里 2022 或 2023 那份），严格按下面的考场流程执行，包括开卷 3 分钟分配时间。</td><td>一份完整答卷</td></tr>
+  <tr><td>B3 · 1h</td><td>逐题对答案，错题按"概念 / 技巧 / 执行"三栏归类；执行类错题必须写一句"当时为什么没止损"。</td><td>错题归因表</td></tr>
+  </tbody>
+  </table>
+  <div class="check"><b>验收：</b>首份卷 ≥ 78；<b>执行类失分 ≤ 4 分</b>（这条比总分更重要）。</div>
+</div>
+
+<div class="week">
+  <div class="wh"><div class="wt">W5 · 全真模拟 + 错题回炉</div><div class="wd">12/7 – 12/13　≈ 6 h</div></div>
+  <div class="goal">目标：把"会做"稳定转化成"拿到分"。</div>
+  <table>
+  <thead><tr><th style="width:52px;">Block</th><th>做什么</th><th style="width:180px;">产出</th></tr></thead>
+  <tbody>
+  <tr><td>B1 · 1h40</td><td>第二份 past paper，限时。做完当天不复盘。</td><td>—</td></tr>
+  <tr><td>B2 · 1h40</td><td>隔天做第三份（2024 或 2025），中间只复盘不回看笔记。</td><td>—</td></tr>
+  <tr><td>B3 · 1.5h</td><td>错题回炉：只做前三周错题本上的题，重做一遍；仍错的单独标记，考前只看这些。</td><td>精简版错题本</td></tr>
+  <tr><td>B4 · 1h</td><td>考前 3 天：只背 5 张卡（根式符号、反三角主值、Leibniz、f<sup>g</sup> 三步、积分决策树）+ 考场流程卡。<b>不碰新题。</b></td><td>5 张卡</td></tr>
+  </tbody>
+  </table>
+  <div class="check"><b>验收：</b>第二、三份卷 ≥ 82；Q3 / Q4 / Q7 类型题零失分。</div>
+</div>
+
+<h2><span class="num">05</span>考场执行流程（针对那 7 分）</h2>
+
+<p>这七条是硬规则，不是建议。期中的 7 分执行失分，全部可以靠它们拦下来。</p>
+
+<ol class="flow">
+  <li><b>开卷 3 分钟：先分配，再动笔</b><span>通读全卷，在题号旁标 ● 会 / ◐ 半会 / ○ 不会。按「1 分 ≈ 1 分钟」分配，最后留 10 分钟检查。</span></li>
+  <li><b>设止损线，并且真的执行</b><span>某题用时超过配额的 1.5 倍，立即停笔写「↩ 回来」，跳下一题。期中 Q4(b) 就是这样吃掉了 Q4(c) 的 4 分——不许在一道题上耗到没有第二道题。</span></li>
+  <li><b>顺序：先扫 ●，再攻 ◐，最后 ○</b><span>会做的分先落袋。○ 的题留到最后，哪怕只写第一行也可能拿步骤分。</span></li>
+  <li><b>连锁题纪律</b><span>(a) 写完先花 30 秒自检：化简了吗？代个特殊值对吗？然后再进 (b)。期中 Q7 就是 (a) 没化简，直接导致 (b) 空白。</span></li>
+  <li><b>每题收笔前 5 秒检查表</b><span>取对数还原了吗？（Q3d）求导化简了吗？（Q7a）区间 / 主值验了吗？（Q4b）回到原变量了吗？</span></li>
+  <li><b>题目给的 "You may use …" 必须用</b><span>出题人写提示的地方，就是那一问的得分点。Q4(b) 的提示就是最短路径，绕开它等于自己加难度。</span></li>
+  <li><b>不做无用功</b><span>只问 p′(0) 就别算 p′(x) 的一般式；∞ 处极限不必先有理化；低分题不值得花高分题的时间。</span></li>
+</ol>
+
+<h2><span class="num">06</span>资源对照</h2>
+
+<table>
+<thead><tr><th style="width:150px;">用途</th><th>用哪份文件</th></tr></thead>
+<tbody>
+<tr><td>逐题对照</td><td>MathMidTerm / Midterm_Solutions.pdf（官方解答，第 3–4 页是 Q4、Q7 的关键）</td></tr>
+<tr><td>同类加练</td><td>练习题与学习资料 / 1131_2025a_midterm.pdf、1131_2526a_mtsol.pdf</td></tr>
+<tr><td>积分追平</td><td>练习题与学习资料 / AMA1131_Lecture8-9_积分练习.pdf（配 .md 版方便检索）</td></tr>
+<tr><td>积分加练</td><td>1131_Tutorial / tutorial 2.pdf、tutorial 3.pdf、misc exs 1.pdf（+ sol）</td></tr>
+<tr><td>全真模拟</td><td>1131_Paper / 6 份历年卷（2022–2025），W4 用 1 份，W5 用 2 份</td></tr>
+<tr><td>概念回看</td><td>Lecture_5.pdf（导数定义、可导 vs 导函数连续）、Lecture_6.pdf（对数求导）、Lecture_7.pdf（Leibniz、优化）</td></tr>
+</tbody>
+</table>
+
+<h2><span class="num">07</span>如果时间不够：最小方案</h2>
+
+<div class="callout">
+  <div class="h">只有 10 小时的情况下，按这个顺序做</div>
+  <ol style="margin-bottom:0;">
+    <li><b>反三角主值 + Q4(b) 重做（3 h）</b>——单位时间回报最高，直接对应 5 分，而且是期末必考题型。</li>
+    <li><b>Leibniz 模板 + Q7 重做（2 h）</b>——纯模板化，2 小时能把 4 分变成 0 失分。</li>
+    <li><b>考场流程卡背下来，用一份 past paper 演练一次（3 h）</b>——对应 7 分执行失分。</li>
+    <li><b>积分方法决策树 + 20 题（2 h）</b>——期末 60% 里积分占比最大，至少要能识别题型。</li>
+  </ol>
+</div>
+
+<div class="foot">
+  诊断依据：Midterm_test.pdf（8 题，100 分）、Midterm_Solutions.pdf（官方解答）、Paper_Midterm_24108869D.pdf（14 页扫描答卷，其中 8 页作答、6 页空白）、AMA1131_Syllabus.pdf（评分与教学计划）。
+</div>
+
+</div>
+</body>
+</html>
