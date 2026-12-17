@@ -1,0 +1,11 @@
+<Slide style={{ background: '#0B1420', padding: 60, fontFamily: "'Segoe UI', 'Helvetica Neue', Arial, sans-serif", justifyContent: 'center', alignItems: 'center' }}>
+  <Text style={{ fontSize: 14, color: '#7F93A8', letterSpacing: 4 }}>FINPILOT</Text>
+  <Box style={{ height: 36 }} />
+  <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#F2F6FA', lineHeight: 1.2, letterSpacing: -1, textAlign: 'center' }}>
+    Same model.<br />Better evidence.
+  </Text>
+  <Box style={{ height: 44 }} />
+  <Box style={{ height: 1, width: 1160, background: 'rgba(255,255,255,0.10)' }} />
+  <Box style={{ height: 26 }} />
+  <Text style={{ fontSize: 16, color: '#6E8296', letterSpacing: 1 }}>COMP4431 Artificial Intelligence · Group Project</Text>
+</Slide>

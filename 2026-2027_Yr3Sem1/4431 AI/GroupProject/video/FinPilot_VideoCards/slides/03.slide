@@ -1,0 +1,15 @@
+<Slide style={{ background: '#0B1420', padding: 60, fontFamily: "'Segoe UI', 'Helvetica Neue', Arial, sans-serif" }}>
+  <Text style={{ fontSize: 14, color: '#7F93A8', letterSpacing: 3 }}>WHY IT WORKS</Text>
+  <Box style={{ height: 1, background: 'rgba(255,255,255,0.10)', marginTop: 16 }} />
+  <Box style={{ flex: 1 }} />
+  <Text style={{ fontSize: 34, color: '#8FA3B8', lineHeight: 1.4 }}>No retraining.</Text>
+  <Box style={{ height: 14 }} />
+  <Text style={{ fontSize: 34, color: '#8FA3B8', lineHeight: 1.4 }}>No new weights.</Text>
+  <Box style={{ height: 44 }} />
+  <Box style={{ height: 1, background: 'rgba(255,255,255,0.10)' }} />
+  <Box style={{ height: 40 }} />
+  <Text style={{ fontSize: 50, fontWeight: 'bold', color: '#F2F6FA', lineHeight: 1.25, letterSpacing: -0.5 }}>
+    Update <span style={{ color: '#E0A458' }}>one knowledge file</span> — and it knows.
+  </Text>
+  <Box style={{ flex: 1 }} />
+</Slide>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peihang Wu — Computer Science @ PolyU</title>
+  <meta name="description" content="Portfolio of Peihang Wu (吴沛航), a Computer Science student at The Hong Kong Polytechnic University working across systems, data, and machine learning.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Adds a "js" class so styles can hide reveal elements only when JavaScript is available. -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Peihang Wu</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HOME / HERO ============ -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Hello, I'm</p>
+          <h1 id="hero-title">
+            Peihang Wu
+            <span class="hero-name-zh" lang="zh-Hans">吴沛航</span>
+          </h1>
+          <p class="hero-tagline">
+            B.Sc. Computer Science student at The Hong Kong Polytechnic University.
+            I build systems, then check whether they actually hold up.
+          </p>
+          <p class="hero-meta">Hong Kong SAR · Class of 2028 · GPA 3.3/4.3</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <p class="hero-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span><strong>Currently:</strong> studying diffusion models and turning systems coursework into documented, reproducible projects.</span>
+          </p>
+        </div>
+        <img class="hero-avatar" src="assets/avatar.jpg" alt="Peihang Wu's avatar illustration" width="280" height="280">
+      </div>
+    </section>
+
+    <!-- ============ ABOUT + QUICK FACTS + FOCUS ============ -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">01 — About</p>
+          <h2 id="about-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main">
+            <p class="about-lead">I build systems, then check whether they actually hold up.</p>
+            <div class="prose">
+              <p>
+                I am a Computer Science undergraduate at The Hong Kong Polytechnic
+                University, working at the intersection of systems, data, and machine
+                learning.
+              </p>
+              <p>
+                My work so far ranges from a Rust sensor pipeline and a multi-threaded
+                HTTP server to a leakage-safe temperature forecasting study and a full
+                DDPM derivation pack. I care about the parts that make a project
+                trustworthy: baselines, verification, reproducible runs, and writing
+                that explains the trade-offs. I am especially interested in systems
+                reliability and generative models.
+              </p>
+            </div>
+            <ul class="focus-tags" aria-label="Research interests">
+              <li>Systems reliability</li>
+              <li>Time-series forecasting</li>
+              <li>Diffusion models</li>
+              <li>Technical writing</li>
+            </ul>
+          </div>
+
+          <aside class="facts-card" aria-labelledby="facts-title">
+            <h3 id="facts-title">Quick facts</h3>
+            <dl class="facts-list">
+              <div>
+                <dt>Degree</dt>
+                <dd>B.Sc. Computer Science, PolyU</dd>
+              </div>
+              <div>
+                <dt>Class of</dt>
+                <dd>2028</dd>
+              </div>
+              <div>
+                <dt>GPA</dt>
+                <dd>3.3 / 4.3</dd>
+              </div>
+              <div>
+                <dt>Publication</dt>
+                <dd>1 IGI Global book chapter (2026)</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Hong Kong SAR</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <h3 class="threads-title">What I work on</h3>
+        <p class="section-intro">Three threads that run through the work.</p>
+        <div class="threads-grid">
+          <article class="thread-card reveal">
+            <span class="thread-index">01</span>
+            <h4>Systems &amp; concurrency</h4>
+            <p>Thread-safe buffers, sockets, and OS-level projects in Rust, Python, and Java — measured rather than assumed.</p>
+          </article>
+          <article class="thread-card reveal">
+            <span class="thread-index">02</span>
+            <h4>Data &amp; forecasting</h4>
+            <p>Leakage-safe pipelines, honest baselines, and chronological evaluation, with the experiment code kept alongside the report.</p>
+          </article>
+          <article class="thread-card reveal">
+            <span class="thread-index">03</span>
+            <h4>Generative models</h4>
+            <p>From the ELBO to noise prediction: derivations, numerical checks, and clear technical writing about diffusion models.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & EDUCATION ============ -->
+    <section id="experience" class="section section-alt" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">02 — Experience</p>
+          <h2 id="experience-title">Experience &amp; Education</h2>
+        </div>
+        <p class="section-intro">
+          Research, student-organisation work, and the degree behind it.
+        </p>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <p class="timeline-date">
+              <time datetime="2024-09">Sep 2024</time> — <time datetime="2028-06">Expected Jun 2028</time>
+            </p>
+            <div class="timeline-body">
+              <h3>The Hong Kong Polytechnic University</h3>
+              <p class="timeline-role">Bachelor of Science · Computer Science</p>
+              <p class="timeline-meta">Hong Kong SAR · GPA 3.3/4.3</p>
+              <p>Relevant coursework, with final grades where available:</p>
+              <ul class="grade-tags">
+                <li>Database Systems <span>A-</span></li>
+                <li>Operating Systems <span>A-</span></li>
+                <li>Computer Organization <span>A-</span></li>
+                <li>Data Structures <span>B+</span></li>
+                <li>Computer Networking <span>B+</span></li>
+                <li>Introductory Statistics <span>B+</span></li>
+                <li>Introductory Statistics for Business <span>A</span></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <p class="timeline-date">
+              <time datetime="2026-06">Jun 2026</time> — <time datetime="2026-08">Aug 2026</time>
+            </p>
+            <div class="timeline-body">
+              <h3>Research Assistant Intern</h3>
+              <p class="timeline-role">Xinchuang Haihe Laboratory · Tianjin, China</p>
+              <ul class="bullet-list">
+                <li>Worked with the Unmanned Systems Department's multi-agent systems research team on system reliability and inter-agent coordination.</li>
+                <li>Assisted with experiment design, model execution, and benchmark-based system evaluation.</li>
+                <li>Studied information and constraint loss during inter-agent interaction, with attention to action constraints and reliability.</li>
+              </ul>
+              <ul class="tags">
+                <li>Multi-agent systems</li>
+                <li>Evaluation</li>
+                <li>Reliability</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <p class="timeline-date">
+              <time datetime="2024-10">Oct 2024</time> — <time datetime="2025-05">May 2025</time>
+            </p>
+            <div class="timeline-body">
+              <h3>Assistant Secretary of Information</h3>
+              <p class="timeline-role">China Mainland Student Association</p>
+              <ul class="bullet-list">
+                <li>Supported student communications and event operations as part of the association's information team.</li>
+                <li>Managed the association's social media account and published more than 20 posts.</li>
+                <li>Helped design and coordinate student activities.</li>
+              </ul>
+              <ul class="tags">
+                <li>Communications</li>
+                <li>Event operations</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <p class="timeline-date">
+              <time datetime="2026">2026</time>
+            </p>
+            <div class="timeline-body">
+              <h3>Book chapter · IGI Global</h3>
+              <p class="timeline-role">Real-time sensor data aggregation</p>
+              <p>
+                Published a book chapter on real-time sensor aggregation with L. Huang
+                and co-authors.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">03 — Selected work</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <p class="section-intro">
+          Coursework and independent projects, with the numbers that matter. Each
+          case study covers the problem, the engineering decisions, and the results.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <p class="project-meta">Machine Learning · 2026</p>
+            <h3 class="project-title">Diffusion Models Study Pack</h3>
+            <p class="project-desc">
+              A self-contained DDPM study pack: derivations, verified PyTorch
+              numerics, and a 22-slide academic report. Traces the complete chain
+              from maximum likelihood to the simplified noise-prediction loss.
+            </p>
+            <dl class="project-metrics">
+              <div><dt>Study docs</dt><dd>7</dd></div>
+              <div><dt>Report slides</dt><dd>22</dd></div>
+              <div><dt>U-Net params</dt><dd>12.4M</dd></div>
+              <div><dt>Relative error</dt><dd>~1e-6</dd></div>
+            </dl>
+            <ul class="tags">
+              <li>PyTorch</li>
+              <li>Diffusion Models</li>
+              <li>Technical Writing</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://minskot.github.io/projects/ddpm-study-pack/" target="_blank" rel="noopener noreferrer" aria-label="Read the Diffusion Models Study Pack case study">Case study <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Minskot/diffusion-models-notes" target="_blank" rel="noopener noreferrer" aria-label="View the Diffusion Models Study Pack source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-meta">Machine Learning · Sep–Oct 2026</p>
+            <h3 class="project-title">Temperature Forecasting</h3>
+            <p class="project-desc">
+              An end-to-end forecasting study built from 18 European weather
+              stations. The selected histogram gradient boosting model reaches a
+              test MAE of 1.228 °C, 26.3% better than a persistence baseline.
+            </p>
+            <dl class="project-metrics">
+              <div><dt>Test MAE</dt><dd>1.228 °C</dd></div>
+              <div><dt>Test R²</dt><dd>0.957</dd></div>
+              <div><dt>vs. persistence</dt><dd>26.3%</dd></div>
+              <div><dt>Features</dt><dd>239</dd></div>
+            </dl>
+            <ul class="tags">
+              <li>Python</li>
+              <li>scikit-learn</li>
+              <li>Time Series</li>
+              <li>Feature Engineering</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://minskot.github.io/projects/temperature-forecasting/" target="_blank" rel="noopener noreferrer" aria-label="Read the Temperature Forecasting case study">Case study <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Minskot/TemperatureForecasting" target="_blank" rel="noopener noreferrer" aria-label="View the Temperature Forecasting source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-meta">Systems · Apr 2026 · COMP2432</p>
+            <h3 class="project-title">Distributed Sensor Data Aggregation Platform</h3>
+            <p class="project-desc">
+              A Rust platform that collects sensor readings under load, buffers them
+              without loss, aggregates windows concurrently, detects anomalies,
+              persists JSONL, and serves a live view.
+            </p>
+            <dl class="project-metrics">
+              <div><dt>Throughput</dt><dd>80k/s</dd></div>
+              <div><dt>Data loss</dt><dd>0</dd></div>
+              <div><dt>Buffer levels</dt><dd>2</dd></div>
+              <div><dt>Anomaly detectors</dt><dd>3</dd></div>
+            </dl>
+            <ul class="tags">
+              <li>Rust</li>
+              <li>Concurrency</li>
+              <li>Operating Systems</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://minskot.github.io/projects/sensor-aggregation-platform/" target="_blank" rel="noopener noreferrer" aria-label="Read the Distributed Sensor Data Aggregation Platform case study">Case study <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Minskot/Distributed-Sensor-Data-Aggregation-Platform-" target="_blank" rel="noopener noreferrer" aria-label="View the Distributed Sensor Data Aggregation Platform source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-more">
+          <a href="https://minskot.github.io/projects/" target="_blank" rel="noopener noreferrer">All 12 projects <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Minskot" target="_blank" rel="noopener noreferrer">Browse GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">04 — Skills</p>
+          <h2 id="skills-title">Skills</h2>
+        </div>
+        <p class="section-intro">
+          Evidence over percentages — each group points to the work behind it.
+        </p>
+
+        <div class="skill-groups">
+          <article class="skill-group reveal">
+            <h3>Languages</h3>
+            <p class="skill-note">
+              Languages used to ship course projects and experiments.
+            </p>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Python</li>
+              <li>Rust</li>
+              <li>C++</li>
+              <li>TypeScript</li>
+              <li>Bash / AWK</li>
+              <li>SQL</li>
+              <li>MIPS Assembly</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>Systems</h3>
+            <p class="skill-note">
+              Concurrency, sockets, and the parts of an OS that show up under load.
+            </p>
+            <ul class="tags">
+              <li>Multithreading</li>
+              <li>Mutex / RwLock</li>
+              <li>Producer–consumer</li>
+              <li>TCP sockets</li>
+              <li>HTTP</li>
+              <li>Linux</li>
+              <li>QtSpim</li>
+              <li>Logisim</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>Data &amp; ML</h3>
+            <p class="skill-note">
+              Building pipelines that make results defensible, not just impressive.
+            </p>
+            <ul class="tags">
+              <li>pandas</li>
+              <li>NumPy</li>
+              <li>scikit-learn</li>
+              <li>PyTorch</li>
+              <li>Feature engineering</li>
+              <li>Chronological evaluation</li>
+              <li>Matplotlib</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>Databases &amp; Web</h3>
+            <p class="skill-note">
+              Relational modelling, JDBC, and enough front-end to ship a clean interface.
+            </p>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>JDBC</li>
+              <li>PreparedStatement</li>
+              <li>Java Swing</li>
+              <li>JavaWeb / Servlet</li>
+              <li>Spring Boot</li>
+              <li>HTML / CSS / JS</li>
+              <li>Next.js</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>Tooling</h3>
+            <p class="skill-note">
+              The toolchain behind reproducible experiments and readable documents.
+            </p>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub Actions</li>
+              <li>LaTeX</li>
+              <li>Ghostscript</li>
+              <li>python-pptx</li>
+              <li>VS Code</li>
+              <li>PDF tooling</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">05 — Contact</p>
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <p class="section-intro">
+          Happy to talk about systems, data, or study notes. Email is the most
+          reliable way to reach me — including about the parts that did not work
+          the first time.
+        </p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">University email</span>
+            <a href="mailto:24108869d@connect.polyu.hk">24108869d@connect.polyu.hk</a>
+          </li>
+          <li>
+            <span class="contact-label">Personal email</span>
+            <a href="mailto:m858126435@gmail.com">m858126435@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/Minskot" target="_blank" rel="noopener noreferrer">github.com/Minskot</a>
+          </li>
+          <li>
+            <span class="contact-label">Xiaohongshu</span>
+            <a href="https://www.xiaohongshu.com/user/profile/66c30690000000001d023274" target="_blank" rel="noopener noreferrer">Xiaohongshu profile</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Peihang Wu <span lang="zh-Hans">吴沛航</span>. Built with plain HTML, CSS, and JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Minskot" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://minskot.github.io/projects/" target="_blank" rel="noopener noreferrer">Full project index <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

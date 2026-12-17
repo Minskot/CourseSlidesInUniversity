@@ -1,0 +1,7 @@
+<Slide style={{ background: '#0B1420', padding: 60, fontFamily: "'Segoe UI', 'Helvetica Neue', Arial, sans-serif", justifyContent: 'center' }}>
+  <Text style={{ fontSize: 14, color: '#E0A458', letterSpacing: 3 }}>THE QUESTION</Text>
+  <Box style={{ height: 32 }} />
+  <Text style={{ fontSize: 76, fontWeight: 'bold', color: '#F2F6FA', lineHeight: 1.15, letterSpacing: -1 }}>
+    Is Jensen Huang<br /><span style={{ color: '#E0A458' }}>still</span> NVIDIA's CEO?
+  </Text>
+</Slide>

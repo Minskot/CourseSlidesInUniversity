@@ -1,0 +1,43 @@
+=== boot pid=27628 ts=2026-11-16 19:34:29.415 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js create FinPilot_VideoCards.pptx ===
+[2026-11-16 19:34:29.413] [INFO ] [pid=27628] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=2308 ts=2026-11-16 19:34:43.434 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/01.slide ===
+[2026-11-16 19:34:43.434] [INFO ] [pid=2308] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:34:43.487] [INFO ] [pid=2308] [slide-version] fileId=sid_mwj6 version=0 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=2928 ts=2026-11-16 19:35:02.561 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/02.slide ===
+[2026-11-16 19:35:02.560] [INFO ] [pid=2928] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:35:02.607] [INFO ] [pid=2928] [slide-version] fileId=sid_mwj6 version=1 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=21972 ts=2026-11-16 19:35:15.717 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/03.slide ===
+[2026-11-16 19:35:15.716] [INFO ] [pid=21972] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:35:15.759] [INFO ] [pid=21972] [slide-version] fileId=sid_mwj6 version=2 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=12228 ts=2026-11-16 19:35:29.324 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/04.slide ===
+[2026-11-16 19:35:29.323] [INFO ] [pid=12228] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:35:29.370] [INFO ] [pid=12228] [slide-version] fileId=sid_mwj6 version=3 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=26596 ts=2026-11-16 19:40:11.052 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/01.slide --page-index 0 ===
+[2026-11-16 19:40:11.051] [INFO ] [pid=26596] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:40:11.097] [INFO ] [pid=26596] [slide-version] fileId=sid_mwj6 version=4 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=19424 ts=2026-11-16 19:46:48.680 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/01.slide --page-index 0 ===
+[2026-11-16 19:46:48.679] [INFO ] [pid=19424] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:46:48.729] [ERROR] [pid=19424] [http] editorStatus http 404 url=http://127.0.0.1:39099/localapi/editor/status req={"file_path":"D:\\Desktop\\4431 AI\\GroupProject\\video\\FinPilot_VideoCards\\FinPilot_VideoCards.pptx"} resp={"code":-1,"message":"no editor open for file_path=D:\\Desktop\\4431 AI\\GroupProject\\video\\FinPilot_VideoCards\\FinPilot_VideoCards.pptx"} ms=35
+[2026-11-16 19:46:48.731] [WARN ] [pid=19424] [slide-version] no editor for filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx, trigger reopen
+[2026-11-16 19:46:48.746] [ERROR] [pid=19424] [http] editorStatus http 404 url=http://127.0.0.1:39099/localapi/editor/status req={"file_path":"D:\\Desktop\\4431 AI\\GroupProject\\video\\FinPilot_VideoCards\\FinPilot_VideoCards.pptx"} resp={"code":-1,"message":"no editor open for file_path=D:\\Desktop\\4431 AI\\GroupProject\\video\\FinPilot_VideoCards\\FinPilot_VideoCards.pptx"} ms=3
+[2026-11-16 19:46:48.753] [INFO ] [pid=19424] [open-file] open send url=http://127.0.0.1:39099/localapi/open filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+[2026-11-16 19:46:48.773] [INFO ] [pid=19424] [open-file] open ok fileId=00C55A92 fileType=slide filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx ms=10
+[2026-11-16 19:46:48.778] [INFO ] [pid=19424] [slide-version] fileId=00C55A92 version=0 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=13948 ts=2026-11-16 19:47:00.692 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/01.slide --page-index 0 ===
+[2026-11-16 19:47:00.691] [INFO ] [pid=13948] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:47:00.741] [INFO ] [pid=13948] [slide-version] fileId=00C55A92 version=0 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=28156 ts=2026-11-16 19:47:16.133 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/03.slide --page-index 2 ===
+[2026-11-16 19:47:16.132] [INFO ] [pid=28156] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:47:16.181] [INFO ] [pid=28156] [slide-version] fileId=00C55A92 version=1 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=26644 ts=2026-11-16 19:47:33.845 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/04.slide --page-index 3 ===
+[2026-11-16 19:47:33.845] [INFO ] [pid=26644] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:47:33.892] [INFO ] [pid=26644] [slide-version] fileId=00C55A92 version=2 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=28520 ts=2026-11-16 19:47:49.849 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/05.slide ===
+[2026-11-16 19:47:49.848] [INFO ] [pid=28520] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:47:49.896] [INFO ] [pid=28520] [slide-version] fileId=00C55A92 version=3 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=20724 ts=2026-11-16 19:48:34.930 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/03.slide --page-index 2 ===
+[2026-11-16 19:48:34.930] [INFO ] [pid=20724] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:48:34.978] [INFO ] [pid=20724] [slide-version] fileId=00C55A92 version=4 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx
+=== boot pid=13960 ts=2026-11-16 19:48:51.894 cwd=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards argv=C:\Users\劳模室智能化\.workbuddy-ai\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl FinPilot_VideoCards.pptx --dsl-file slides/04.slide --page-index 3 ===
+[2026-11-16 19:48:51.894] [INFO ] [pid=13960] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-16 19:48:51.941] [INFO ] [pid=13960] [slide-version] fileId=00C55A92 version=5 filePath=D:\Desktop\4431 AI\GroupProject\video\FinPilot_VideoCards\FinPilot_VideoCards.pptx

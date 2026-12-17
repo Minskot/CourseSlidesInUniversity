@@ -1,0 +1,11 @@
+<Slide style={{ background: '#0B1420', padding: 60, fontFamily: "'Segoe UI', 'Helvetica Neue', Arial, sans-serif" }}>
+  <Text style={{ fontSize: 14, color: '#7F93A8', letterSpacing: 3 }}>EVIDENCE</Text>
+  <Box style={{ height: 1, background: 'rgba(255,255,255,0.10)', marginTop: 16 }} />
+  <Box style={{ flex: 1 }} />
+  <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#F2F6FA', lineHeight: 1.25, letterSpacing: -0.5 }}>Every claim carries a source you can open.</Text>
+  <Box style={{ height: 48 }} />
+  <Image src="assets/source_strip.png" style={{ width: 1160, height: 151, borderRadius: 8, border: '1px solid rgba(255,255,255,0.14)', objectFit: 'cover' }} />
+  <Box style={{ height: 24 }} />
+  <Text style={{ fontSize: 15, color: '#7F93A8', lineHeight: 1.5 }}>Each ID opens the original filing — event date, publication date, source hash.</Text>
+  <Box style={{ flex: 1 }} />
+</Slide>

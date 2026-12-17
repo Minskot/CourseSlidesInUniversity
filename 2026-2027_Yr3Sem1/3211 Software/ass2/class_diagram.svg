@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="790" viewBox="0 0 910 790" font-family="Arial, Helvetica, sans-serif">
+<rect width="910" height="790" fill="#ffffff"/>
+<defs><marker id="tri" markerWidth="18" markerHeight="16" refX="9" refY="15" orient="auto"><path d="M1,15 L9,1 L17,15 z" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4"/></marker></defs>
+<polyline points="250,215 250,180 390,180 390,150" fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="381,152 399,152 390,138" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4"/>
+<polyline points="660,215 660,180 510,180 510,150" fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="501,152 519,152 510,138" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4"/>
+<line x1="450" y1="137" x2="450" y2="405" stroke="#1a1a1a" stroke-width="1.6"/>
+<polygon points="450,497 461,508 450,519 439,508" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="450" y1="519" x2="450" y2="590" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="575.0" y1="636" x2="645.0" y2="636" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="438" y="207" text-anchor="end" font-size="15" fill="#111">1</text>
+<text x="463" y="395" text-anchor="start" font-size="15" fill="#111">0..*</text>
+<text x="437" y="539" text-anchor="end" font-size="15" fill="#111">1</text>
+<text x="437" y="582" text-anchor="end" font-size="15" fill="#111">1..*</text>
+<text x="583.0" y="628" text-anchor="start" font-size="15" fill="#111">*</text>
+<text x="637.0" y="628" text-anchor="end" font-size="15" fill="#111">1</text>
+<rect x="325.0" y="24" width="250" height="113" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="450" y="45" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Customer</text>
+<line x1="325.0" y1="54" x2="575.0" y2="54" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="337.0" y="71" font-size="15" fill="#111">phoneNumber</text>
+<text x="337.0" y="92" font-size="15" fill="#111">address</text>
+<line x1="325.0" y1="104" x2="575.0" y2="104" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="337.0" y="121" font-size="15" fill="#111">placeOrder()</text>
+<rect x="150.0" y="215" width="200" height="71" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="250" y="236" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Person</text>
+<line x1="150.0" y1="245" x2="350.0" y2="245" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="162.0" y="262" font-size="15" fill="#111">name</text>
+<line x1="150.0" y1="274" x2="350.0" y2="274" stroke="#1a1a1a" stroke-width="1.2"/>
+<rect x="525.0" y="215" width="270" height="71" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="660" y="236" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Company</text>
+<line x1="525.0" y1="245" x2="795.0" y2="245" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="537.0" y="262" font-size="15" fill="#111">governmentRegistrationNo</text>
+<line x1="525.0" y1="274" x2="795.0" y2="274" stroke="#1a1a1a" stroke-width="1.2"/>
+<rect x="325.0" y="405" width="250" height="92" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="450" y="426" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Order</text>
+<line x1="325.0" y1="435" x2="575.0" y2="435" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="337.0" y="452" font-size="15" fill="#111">date</text>
+<line x1="325.0" y1="464" x2="575.0" y2="464" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="337.0" y="481" font-size="15" fill="#111">addItem()</text>
+<rect x="325.0" y="590" width="250" height="92" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="450" y="611" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">OrderItem</text>
+<line x1="325.0" y1="620" x2="575.0" y2="620" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="337.0" y="637" font-size="15" fill="#111">quantity</text>
+<text x="337.0" y="658" font-size="15" fill="#111">priceAtCreation</text>
+<line x1="325.0" y1="670" x2="575.0" y2="670" stroke="#1a1a1a" stroke-width="1.2"/>
+<rect x="645.0" y="590" width="240" height="155" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="765" y="611" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Product</text>
+<line x1="645.0" y1="620" x2="885.0" y2="620" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="657.0" y="637" font-size="15" fill="#111">name</text>
+<text x="657.0" y="658" font-size="15" fill="#111">price</text>
+<text x="657.0" y="679" font-size="15" fill="#111">quantityInStock</text>
+<line x1="645.0" y1="691" x2="885.0" y2="691" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="657.0" y="708" font-size="15" fill="#111">updatePrice()</text>
+<text x="657.0" y="729" font-size="15" fill="#111">updateStock()</text>
+</svg>

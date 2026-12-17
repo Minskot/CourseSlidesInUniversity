@@ -1,0 +1,14 @@
+<Slide style={{ background: '#0B1420', padding: 60, fontFamily: "'Segoe UI', 'Helvetica Neue', Arial, sans-serif", justifyContent: 'center' }}>
+  <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 56 }}>
+    <Box style={{ width: 504, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 14, color: '#7F93A8', letterSpacing: 3 }}>COMP4431 · GROUP PROJECT</Text>
+      <Box style={{ height: 24 }} />
+      <Text style={{ fontSize: 68, fontWeight: 'bold', color: '#F2F6FA', letterSpacing: -2, lineHeight: 1.1 }}>FinPilot</Text>
+      <Box style={{ height: 20 }} />
+      <Text style={{ fontSize: 20, color: '#9FB2C6', lineHeight: 1.5 }}>A bilingual financial-education chatbot that answers with sources you can open.</Text>
+      <Box style={{ height: 40 }} />
+      <Text style={{ fontSize: 13, color: '#E0A458', letterSpacing: 2 }}>THE MODEL IS FROZEN. THE WORLD ISN'T.</Text>
+    </Box>
+    <Image src="assets/home_hero.png" style={{ width: 600, height: 307, borderRadius: 10, border: '1px solid rgba(255,255,255,0.14)', objectFit: 'cover' }} />
+  </Box>
+</Slide>
